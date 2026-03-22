@@ -1,0 +1,3 @@
+C:\Users\Иван_Жупанин\source\repos\Zhupanin_Ivan_Kursovaya_winf\Zhupanin_Ivan_Kursovaya_winf\x64\Debug\Zhupanin_Ivan_Kursovaya_winf.vcxproj.AssemblyReference.cache
+C:\Users\Иван_Жупанин\source\repos\Zhupanin_Ivan_Kursovaya_winf\Zhupanin_Ivan_Kursovaya_winf\x64\Debug\ZhupaninIvanKursovayawinf.MyForm.resources
+C:\Users\Иван_Жупанин\source\repos\Zhupanin_Ivan_Kursovaya_winf\Zhupanin_Ivan_Kursovaya_winf\x64\Debug\Zhupanin_Ivan_Kursovaya_winf.vcxproj.GenerateResource.cache
